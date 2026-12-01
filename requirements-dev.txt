@@ -1,0 +1,2 @@
+# Build-time only. JDM Soft runs on the Python standard library.
+pyinstaller>=6.10
